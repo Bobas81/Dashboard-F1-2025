@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T16:53:19.399Z",
+  "fetchedAt": "2026-12-09T19:06:34.143Z",
   "source": "https://www.f1laps.com/f1-25/leaderboard",
   "tracks": {
     "melbourne": [
@@ -761,11 +761,11 @@
       },
       {
         "rank": 3,
-        "time": "1:23.757",
-        "driver": "Riku",
+        "time": "1:23.711",
+        "driver": "Felix1907",
         "platform": "PS5",
-        "team": "F1 Custom Team",
-        "condition": "Time Trial seco - Apr 24, 2026",
+        "team": "F1 Generic",
+        "condition": "Time Trial seco - Dec 08, 2026",
         "source": "F1Laps F1 25 leaderboard (abudhabi), actualizado automaticamente: https://www.f1laps.com/f1-25/leaderboard/abudhabi/",
         "status": "verified"
       }
