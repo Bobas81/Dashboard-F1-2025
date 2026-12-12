@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T22:06:41.056Z",
+  "fetchedAt": "2026-12-12T20:52:19.948Z",
   "source": "https://www.f1laps.com/f1-25/leaderboard",
   "tracks": {
     "melbourne": [
@@ -409,11 +409,11 @@
       },
       {
         "rank": 3,
-        "time": "1:42.971",
-        "driver": "Rattlehead",
+        "time": "1:42.891",
+        "driver": "Ninjakin",
         "platform": "PS5",
         "team": "F1 Custom Team",
-        "condition": "Time Trial seco - Feb 22, 2026",
+        "condition": "Time Trial seco - Dec 12, 2026",
         "source": "F1Laps F1 25 leaderboard (spa), actualizado automaticamente: https://www.f1laps.com/f1-25/leaderboard/spa/",
         "status": "verified"
       }
